@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --ink: #2d2a45;
+  --mint: #9be7c4;
+  --lavender: #c4a7e7;
+  --peach: #ffd6ba;
+  --cream: #fff7ec;
+  --pink: #ffb3c7;
+}
+
+body {
+  background:
+    radial-gradient(circle at 8% 0%, rgba(155, 231, 196, 0.55), transparent 26rem),
+    radial-gradient(circle at 95% 6%, rgba(196, 167, 231, 0.5), transparent 24rem),
+    radial-gradient(circle at 50% 110%, rgba(255, 214, 186, 0.6), transparent 30rem),
+    var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.font-display { font-family: var(--font-display), monospace; }
+
+.card {
+  background: #fffdf8;
+  border: 3px solid var(--ink);
+  box-shadow: 7px 7px 0 var(--ink);
+}
+.btn-pop {
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  font-weight: 900;
+  padding: 0.65rem 1.1rem;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+  cursor: pointer;
+}
+.btn-pop:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--ink); }
+.btn-pop:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+.btn-pop:disabled { opacity: 0.55; cursor: wait; }
+
+.nav-pill {
+  border: 3px solid var(--ink);
+  background: #fffdf8;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-weight: 900;
+  font-size: 0.85rem;
+  padding: 0.4rem 0.8rem;
+}
+.nav-pill:hover { background: var(--mint); }
+
+.badge {
+  display: inline-block;
+  border: 2px solid var(--ink);
+  font-weight: 900;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.55rem;
+}
+
+.pixel-grid {
+  background-image:
+    linear-gradient(rgba(45, 42, 69, 0.07) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(45, 42, 69, 0.07) 2px, transparent 2px);
+  background-size: 20px 20px;
+}
+
+@keyframes critter-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.critter-bounce { animation: critter-bounce 1.6s ease-in-out infinite; }
+
+@keyframes blink-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+.blink { animation: blink-dot 1.2s steps(1) infinite; }
+
+input, textarea { color: var(--ink); }
+::placeholder { color: #8a84a3; }
