@@ -6,7 +6,7 @@
 lives off public activity: it eats commits, grows with stars and followers, gets hungry
 on quiet days, sleeps after two weeks away, and evolves from egg to legend.
 
-🔗 **Live demo:** https://commit-critter.vercel.app
+🔗 **Live demo:** https://commit-critter-nu.vercel.app
 
 ## Screenshots
 
